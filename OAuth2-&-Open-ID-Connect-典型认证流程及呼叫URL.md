@@ -1,3 +1,13 @@
+## OAuth2
+
+|  URL (GET)     | Doorkeeper Controller   | Parameters |
+| ------------- | ------------- | ---------- |
+| /oauth/authorize | AuthorizationsController#new | client_id, nonce, redirect_uri, response_type, scope, state |
+| /oauth/token (POST) | TokensController#create | client_id, client_secret, code, grant_type="authorization_code",  redirect_uri |
+| /me.json (custom) | HomeController#me | token (AccessToken) |
+
+
+## Open ID Connect
 
 |  URL (GET)     | Doorkeeper Controller   | Parameters |
 | ------------- | ------------- | ---------- |
