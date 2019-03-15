@@ -10,8 +10,8 @@
 * [x] 支持SaaS产品平台接入 (通过Oauth2协议或者OpenID connect协议)
 * [x] 支持部分子公司自建系统接入，提供[ASP.net MVC的接入示例](https://github.com/thape-cn/MVC-oidc-Sample)
 * 授权密钥和ID的管理
-* 授权信息的加密发放（符合openid标准）
-* 授权信息的简化发放（如果应用接入商嫌麻烦）
+* [x] 授权信息的加密发放（符合openid标准）
+* [x] 授权信息的简化发放，OAuth2标准，[示例](https://github.com/thape-cn/doorkeeper-devise-client)
 
 ## 用户数据同其他系统的集成
 
@@ -27,7 +27,7 @@
 
 ## 审计功能
 
-* 记录用户的登录时间，地点（通过IP推断），以及对于接入SSO应用的访问信息。
+* [ ] 记录用户的登录时间，地点（通过IP推断），以及对于接入SSO应用的访问信息。
 * 记录用户本身相关信息的任何变更
 * 记录用户部门的任何变更
 * 记录用户权限的任何变更
